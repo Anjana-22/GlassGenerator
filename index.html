@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glassmorphism Generator</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="preview-area">
+    <div class="ambient-glow" id="ambient-glow"></div>
+
+    <div class="glass-card" id="preview-card">
+      <h2 class="card-title">Glassmorphism UI</h2>
+      <p class="card-subtitle">
+        Live CSS generator with real-time visual rendering and export support.
+      </p>
+    </div>
+  </section>
+
+  <aside class="control-panel">
+    <div class="panel-header">
+      <h1>Glass Generator</h1>
+      <p>
+        Fine-tune blur, transparency, borders, and shadows.
+      </p>
+    </div>
+
+    <div class="controls">
+
+      <div class="control-item">
+        <div class="control-label">
+          <span>Blur</span>
+          <span class="control-value" id="val-blur">18px</span>
+        </div>
+        <input type="range" id="input-blur" min="0" max="50" value="18">
+      </div>
+
+      <div class="control-item">
+        <div class="control-label">
+          <span>Opacity</span>
+          <span class="control-value" id="val-opacity">0.18</span>
+        </div>
+        <input type="range" id="input-opacity" min="0" max="100" value="18">
+      </div>
+
+      <div class="control-item">
+        <div class="control-label">
+          <span>Shadow Blur</span>
+          <span class="control-value" id="val-shadow">28px</span>
+        </div>
+        <input type="range" id="input-shadow" min="0" max="80" value="28">
+      </div>
+
+      <div class="control-item">
+        <div class="control-label">
+          <span>Shadow Opacity</span>
+          <span class="control-value" id="val-shadow-op">0.25</span>
+        </div>
+        <input type="range" id="input-shadow-op" min="0" max="100" value="25">
+      </div>
+
+      <div class="control-item">
+        <div class="control-label">
+          <span>Border Opacity</span>
+          <span class="control-value" id="val-border">0.25</span>
+        </div>
+        <input type="range" id="input-border" min="0" max="100" value="25">
+      </div>
+
+    </div>
+
+    <div class="output-section">
+      <div class="code-box">
+        <div class="code-output" id="code-snippet"></div>
+      </div>
+
+      <div class="button-row">
+        <button class="copy-btn" id="btn-copy-code">
+          Copy CSS
+        </button>
+
+        <button class="random-btn" id="btn-randomize">
+          Randomize
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
